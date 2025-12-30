@@ -1,0 +1,25 @@
+======================================================================
+LEGAL CASE SIMILARITY RETRIEVAL RESULTS
+======================================================================
+
+Query Case No.       Similar Case No.     Similarity Score
+----------------------------------------------------------------------
+Judgement_101        Copy of JUDG__101    1.0000
+Judgement_101        Judgement_230        0.9843
+Judgement_101        Judgement_147        0.9842
+Judgement_101        Judgement_775        0.9832
+Judgement_101        Judgement_141        0.9832
+
+Judgement_102        Copy of JUDG__102    1.0000
+Judgement_102        Judgement_93         0.9935
+Judgement_102        Copy of JUDG__93     0.9935
+Judgement_102        Judgement_155        0.9932
+Judgement_102        Judgement_117        0.9916
+
+Judgement_103        Copy of JUDG__103    1.0000
+Judgement_103        Judgement_111        0.9997
+Judgement_103        Judgement_158        0.9915
+Judgement_103        Judgement_174        0.9915
+Judgement_103        Judgement_1061       0.9907
+
+======================================================================
